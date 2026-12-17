@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Podsetnik</string>
+    <string name="voice_label">Glasovni unos</string>
+    <string name="widget_label">Podsetnik</string>
+    <string name="widget_description">Lista podsetnika preko celog ekrana. Dodirni dvaput za uređivanje.</string>
+    <string name="widget_count">Aktivno: %1$d · dodirni 2× za uređivanje</string>
+    <string name="widget_empty">Nema zadataka.\nDodirni dvaput za uređivanje.</string>
+    <string name="preview_1">Kupiti hleb i mleko</string>
+    <string name="preview_2">Platiti račun za struju</string>
+    <string name="preview_3">Pozvati majstora</string>
+
+    <string name="editor_hint">Dodir = izaberi · Ponovni dodir = izmeni · Drži 2 s = obavljeno · Prevuci udesno = obriši · Zastavica = važno</string>
+    <string name="empty_list">Lista je prazna.\nDodaj zadatak preko + ili mikrofona.</string>
+
+    <string name="voice_prompt">Izgovori novi zadatak…</string>
+    <string name="voice_added">Dodato: %1$s</string>
+    <string name="voice_not_available">Prepoznavanje govora nije dostupno. Instaliraj ili uključi Google aplikaciju.</string>
+
+    <string name="new_task">Novi zadatak</string>
+    <string name="edit_task">Izmeni zadatak</string>
+    <string name="task_hint">Šta treba da uradiš?</string>
+    <string name="important">Važno (crvena zastavica)</string>
+    <string name="save">Sačuvaj</string>
+    <string name="cancel">Otkaži</string>
+    <string name="ok">U redu</string>
+    <string name="marked_done">Obavljeno ✓</string>
+    <string name="marked_undone">Vraćeno kao neobavljeno</string>
+
+    <string name="select_first">Prvo dodirni zadatak da ga izabereš, pa onda sat.</string>
+    <string name="alarm_title">Alarm: %1$s</string>
+    <string name="alarm_once">Jednokratni</string>
+    <string name="alarm_daily">Svaki dan</string>
+    <string name="alarm_yearly">Svake godine</string>
+    <string name="alarm_remove">Ukloni alarm</string>
+    <string name="alarm_removed">Alarm uklonjen</string>
+    <string name="alarm_past">Izabrano vreme je već prošlo.</string>
+    <string name="alarm_set">Alarm podešen: %1$s</string>
+    <string name="alarm_desc_once">%1$s u %2$s</string>
+    <string name="alarm_desc_daily">Svaki dan u %1$s</string>
+    <string name="alarm_desc_yearly">Svake godine %1$s u %2$s</string>
+    <string name="exact_title">Dozvola za tačne alarme</string>
+    <string name="exact_msg">Da bi alarm zazvonio tačno na vreme, dozvoli aplikaciji Podsetnik da zakazuje alarme.</string>
+    <string name="open_settings">Otvori podešavanja</string>
+    <string name="notif_denied">Bez dozvole za obaveštenja alarmi neće biti prikazani.</string>
+
+    <string name="delete_title">Brisanje</string>
+    <string name="delete_done">Obriši obavljene zadatke</string>
+    <string name="delete_all">Obriši sve zadatke</string>
+    <string name="delete_all_confirm">Sigurno obrisati sve zadatke?</string>
+    <string name="delete">Obriši</string>
+    <string name="deleted">Obrisano: %1$s</string>
+    <string name="undo">Vrati</string>
+
+    <string name="sort_importance">Sortiranje: po važnosti</string>
+    <string name="sort_entry">Sortiranje: po redosledu unosa</string>
+    <string name="hide_on">Obavljeni zadaci su sakriveni</string>
+    <string name="hide_off">Obavljeni zadaci se prikazuju</string>
+
+    <string name="settings_title">Izgled widgeta</string>
+    <string name="set_opacity">Neprovidnost pozadine: %1$d%%</string>
+    <string name="set_color">Boja</string>
+    <string name="set_alt_rows">Naizmenične nijanse redova</string>
+    <string name="set_contrast">Razlika nijansi: %1$d%%</string>
+
+    <string name="channel_name">Alarmi podsetnika</string>
+    <string name="notif_title">Podsetnik</string>
+    <string name="notif_title_important">Podsetnik – VAŽNO</string>
+    <string name="done_action">Obavljeno</string>
+
+    <string name="cd_add">Dodaj zadatak</string>
+    <string name="cd_voice">Glasovni unos</string>
+    <string name="cd_alarm">Alarm</string>
+    <string name="cd_delete">Obriši</string>
+    <string name="cd_sort">Sortiranje</string>
+    <string name="cd_hide">Sakrij obavljene</string>
+    <string name="cd_settings">Izgled</string>
+    <string name="cd_close">Gotovo</string>
+    <string name="cd_flag_on">Važno</string>
+    <string name="cd_flag_off">Označi kao važno</string>
+</resources>

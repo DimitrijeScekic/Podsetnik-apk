@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editor_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/editor_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Prvi red: alatke -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_add"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_add"
+                android:src="@drawable/ic_add" />
+
+            <ImageButton
+                android:id="@+id/btn_voice"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_voice"
+                android:src="@drawable/ic_mic" />
+
+            <ImageButton
+                android:id="@+id/btn_alarm"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_alarm"
+                android:src="@drawable/ic_alarm" />
+
+            <ImageButton
+                android:id="@+id/btn_delete"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_delete"
+                android:src="@drawable/ic_delete" />
+
+            <ImageButton
+                android:id="@+id/btn_sort"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_sort"
+                android:src="@drawable/ic_sort" />
+
+            <ImageButton
+                android:id="@+id/btn_hide"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_hide"
+                android:src="@drawable/ic_visibility" />
+
+            <ImageButton
+                android:id="@+id/btn_settings"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_settings"
+                android:src="@drawable/ic_settings" />
+
+            <ImageButton
+                android:id="@+id/btn_close"
+                style="@style/ToolBtn"
+                android:contentDescription="@string/cd_close"
+                android:src="@drawable/ic_check" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="8dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="6dp"
+            android:text="@string/editor_hint"
+            android:textColor="#99FFFFFF"
+            android:textSize="12sp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <TextView
+                android:id="@+id/empty"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/empty_list"
+                android:textColor="#99FFFFFF"
+                android:textSize="15sp"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>
