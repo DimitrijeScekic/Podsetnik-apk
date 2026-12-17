@@ -4,6 +4,7 @@ import android.annotation.SuppressLint;
 import android.content.Context;
 import android.graphics.Color;
 import android.graphics.Paint;
+import android.util.TypedValue;
 import android.view.HapticFeedbackConstants;
 import android.view.LayoutInflater;
 import android.view.MotionEvent;
@@ -93,6 +94,7 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.VH> {
         final View progress;
         final View stripe;
         final TextView text;
+        final View textBox;
         final View alarmRow;
         final TextView alarmText;
         final ImageView flag;
@@ -108,6 +110,7 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.VH> {
             progress = v.findViewById(R.id.item_progress);
             stripe = v.findViewById(R.id.item_stripe);
             text = v.findViewById(R.id.item_text);
+            textBox = v.findViewById(R.id.item_text_box);
             alarmRow = v.findViewById(R.id.item_alarm_row);
             alarmText = v.findViewById(R.id.item_alarm_text);
             flag = v.findViewById(R.id.item_flag);
@@ -164,6 +167,12 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.VH> {
         void bind(Task t, int position, boolean selected) {
             cancelHold();
             text.setText(t.text);
+            int sp = Appearance.textSize(context);
+            text.setTextSize(TypedValue.COMPLEX_UNIT_SP, sp);
+            alarmText.setTextSize(TypedValue.COMPLEX_UNIT_SP, Math.max(9, sp * 0.75f));
+            int pad = Math.round(Appearance.rowPaddingDp(context)
+                    * context.getResources().getDisplayMetrics().density);
+            textBox.setPadding(0, pad, 0, pad);
             if (t.done) {
                 text.setPaintFlags(text.getPaintFlags() | Paint.STRIKE_THRU_TEXT_FLAG);
                 text.setAlpha(0.5f);

@@ -413,6 +413,21 @@ public class EditorActivity extends AppCompatActivity {
         SwitchCompat alt = v.findViewById(R.id.alt_rows);
         TextView contrastLabel = v.findViewById(R.id.contrast_label);
         SeekBar contrast = v.findViewById(R.id.contrast);
+        TextView textSizeLabel = v.findViewById(R.id.text_size_label);
+        SeekBar textSize = v.findViewById(R.id.text_size);
+
+        textSize.setMax(Appearance.TEXT_MAX - Appearance.TEXT_MIN);
+        textSize.setProgress(Appearance.textSize(this) - Appearance.TEXT_MIN);
+        textSizeLabel.setText(getString(R.string.set_text_size, Appearance.textSize(this)));
+        textSize.setOnSeekBarChangeListener(new SimpleSeek() {
+            @Override
+            public void onProgressChanged(SeekBar s, int p, boolean fromUser) {
+                int sp = Appearance.TEXT_MIN + p;
+                textSizeLabel.setText(getString(R.string.set_text_size, sp));
+                Appearance.setTextSize(EditorActivity.this, sp);
+                refresh();
+            }
+        });
 
         opacity.setProgress(Appearance.opacity(this));
         opacityLabel.setText(getString(R.string.set_opacity, Appearance.opacity(this)));

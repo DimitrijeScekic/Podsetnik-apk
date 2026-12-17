@@ -19,7 +19,7 @@ U prvom redu su ikonice:
 | 🗑 | briše izabrani zadatak; ako ništa nije izabrano: „Obriši obavljene“ ili „Obriši sve“ |
 | ☰ / ⚑ | sortiranje: po redosledu unosa ↔ po važnosti |
 | 👁 | prikaži ili sakrij obavljene zadatke |
-| ⚙ | izgled: providnost widgeta, boja, naizmenične nijanse redova i razlika nijansi |
+| ⚙ | izgled: veličina teksta, providnost widgeta, boja, naizmenične nijanse redova i razlika nijansi |
 | ✓ | zatvori mod za uređivanje |
 
 Pokreti na redovima:

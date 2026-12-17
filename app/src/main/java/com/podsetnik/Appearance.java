@@ -21,6 +21,24 @@ public final class Appearance {
     private static final String KEY_OPACITY = "ap_opacity";
     private static final String KEY_ALT = "ap_alt_rows";
     private static final String KEY_CONTRAST = "ap_contrast";
+    private static final String KEY_TEXT = "ap_text_size";
+
+    public static final int TEXT_MIN = 11;
+    public static final int TEXT_MAX = 26;
+
+    /** Veličina teksta zadatka u sp. */
+    public static int textSize(Context c) {
+        return p(c).getInt(KEY_TEXT, 16);
+    }
+
+    public static void setTextSize(Context c, int sp) {
+        p(c).edit().putInt(KEY_TEXT, Math.max(TEXT_MIN, Math.min(TEXT_MAX, sp))).commit();
+    }
+
+    /** Vertikalni razmak u redu (dp), srazmeran veličini teksta. */
+    public static int rowPaddingDp(Context c) {
+        return Math.max(3, Math.round(textSize(c) * 0.45f));
+    }
 
     private Appearance() {
     }

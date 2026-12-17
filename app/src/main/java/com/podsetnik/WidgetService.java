@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.StrikethroughSpan;
+import android.util.TypedValue;
 import android.view.View;
 import android.widget.RemoteViews;
 import android.widget.RemoteViewsService;
@@ -61,6 +62,13 @@ public class WidgetService extends RemoteViewsService {
             }
             rv.setTextViewText(R.id.item_text, text);
             rv.setTextColor(R.id.item_text, t.done ? 0x80FFFFFF : 0xFFFFFFFF);
+
+            int sp = Appearance.textSize(c);
+            rv.setTextViewTextSize(R.id.item_text, TypedValue.COMPLEX_UNIT_SP, sp);
+            rv.setTextViewTextSize(R.id.item_alarm_text, TypedValue.COMPLEX_UNIT_SP, Math.max(9, sp * 0.75f));
+            int pad = Math.round(Appearance.rowPaddingDp(c) * c.getResources().getDisplayMetrics().density);
+            int end = Math.round(6 * c.getResources().getDisplayMetrics().density);
+            rv.setViewPadding(R.id.item_root, 0, pad, end, pad);
 
             rv.setInt(R.id.item_root, "setBackgroundColor", Appearance.rowColor(c, position));
             rv.setInt(R.id.item_stripe, "setBackgroundColor", t.important ? 0xFFE53935 : 0x00000000);

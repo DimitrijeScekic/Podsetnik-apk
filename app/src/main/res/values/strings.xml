@@ -3,15 +3,14 @@
     <string name="app_name">Podsetnik</string>
     <string name="voice_label">Glasovni unos</string>
     <string name="widget_label">Podsetnik</string>
-    <string name="widget_description">Lista podsetnika preko celog ekrana. Dodirni dvaput za uređivanje.</string>
-    <string name="widget_count">Aktivno: %1$d · dodirni 2× za uređivanje</string>
-    <string name="widget_empty">Nema zadataka.\nDodirni dvaput za uređivanje.</string>
+    <string name="widget_description">Lista podsetnika preko celog ekrana</string>
+    <string name="widget_count">Aktivno: %1$d</string>
+    <string name="widget_empty">Nema zadataka</string>
     <string name="preview_1">Kupiti hleb i mleko</string>
     <string name="preview_2">Platiti račun za struju</string>
     <string name="preview_3">Pozvati majstora</string>
 
-    <string name="editor_hint">Dodir = izaberi · Ponovni dodir = izmeni · Drži 2 s = obavljeno · Prevuci udesno = obriši · Zastavica = važno</string>
-    <string name="empty_list">Lista je prazna.\nDodaj zadatak preko + ili mikrofona.</string>
+    <string name="empty_list">Nema zadataka</string>
 
     <string name="voice_prompt">Izgovori novi zadatak…</string>
     <string name="voice_added">Dodato: %1$s</string>
@@ -58,6 +57,7 @@
     <string name="hide_off">Obavljeni zadaci se prikazuju</string>
 
     <string name="settings_title">Izgled widgeta</string>
+    <string name="set_text_size">Veličina teksta: %1$d</string>
     <string name="set_opacity">Neprovidnost pozadine: %1$d%%</string>
     <string name="set_color">Boja</string>
     <string name="set_alt_rows">Naizmenične nijanse redova</string>
